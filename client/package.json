@@ -27,7 +27,7 @@
     "@vue/eslint-config-prettier": "^10.2.0",
     "@vue/eslint-config-typescript": "^14.9.0",
     "autoprefixer": "^10.5.4",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "eslint": "^10.6.0",
     "eslint-plugin-vue": "^10.9.2",
     "jiti": "^2.7.0",
