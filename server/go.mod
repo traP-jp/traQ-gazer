@@ -5,8 +5,8 @@ go 1.26.0
 require (
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/jmoiron/sqlx v1.4.0
-	github.com/labstack/echo/v5 v5.4.7
-	github.com/oapi-codegen/runtime v1.9.1
+	github.com/labstack/echo/v5 v5.5.0
+	github.com/oapi-codegen/runtime v1.10.1
 	github.com/traPtitech/go-traq v0.0.0-20240224021219-538059ee2fa7
 	go.arsenm.dev/pcre v0.0.0-20220530205550-74594f6c8b0e
 )
